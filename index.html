@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student news homepage prototype with a text-first layout and lightweight interactions.">
+  <title>Newsroom Lite | Student Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="notice-bar">
+    <span>Student sustainability redesign</span>
+    <span>Sample stories · not live news</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Newsroom Lite home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-name">NEWSROOM<span class="brand-lite"> LITE</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#latest">Latest</a>
+        <a href="#green-design">Green design</a>
+      </nav>
+      <button class="mode-toggle" id="mode-toggle" type="button" aria-pressed="false">Text-first mode</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" id="top" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow">A SMALLER WAY TO STAY INFORMED</p>
+        <h1 id="intro-title">Clear updates.<br>Less digital clutter.</h1>
+        <p class="intro-text">A student prototype for a calmer news homepage: quick to scan, easy to use, and built without autoplay media or third-party page assets.</p>
+        <a class="primary-link" href="#latest">Browse sample stories <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="brief-card" aria-label="Design summary">
+        <p class="brief-label">THE DESIGN IDEA</p>
+        <p class="brief-number" aria-hidden="true">01</p>
+        <h2>Put the story first.</h2>
+        <p>Text is the main content. Decorative shapes are made with CSS, so the page does not need large hero photos to feel complete.</p>
+        <div class="brief-footer"><span class="status-dot" aria-hidden="true"></span> No autoplay · No remote fonts</div>
+      </aside>
+    </section>
+
+    <section class="latest-section" id="latest" aria-labelledby="latest-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE DAILY BRIEF</p>
+          <h2 id="latest-title">Latest stories</h2>
+          <p class="section-intro">Short demo summaries for testing the layout and search.</p>
+        </div>
+        <div class="search-box">
+          <label for="story-search">Search sample stories</label>
+          <input id="story-search" type="search" placeholder="Try “trees” or “technology”" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="filters" role="group" aria-label="Filter stories by topic">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="singapore" aria-pressed="false">Singapore</button>
+          <button class="filter-button" type="button" data-filter="world" aria-pressed="false">World</button>
+          <button class="filter-button" type="button" data-filter="technology" aria-pressed="false">Technology</button>
+          <button class="filter-button" type="button" data-filter="community" aria-pressed="false">Community</button>
+        </div>
+        <p class="result-count" id="result-count" role="status" aria-live="polite">Showing 6 sample stories</p>
+      </div>
+
+      <div class="story-grid" id="story-grid">
+        <article class="story-card story-feature" data-category="singapore" data-search="singapore shade trees cooler streets walking neighbourhood heat">
+          <div class="story-top"><span class="topic-tag">Singapore</span><span class="read-time">3 min read</span></div>
+          <div class="story-art art-leaves" aria-hidden="true"><span>LOCAL<br>PLACES</span></div>
+          <h3>How shaded walkways can make everyday trips cooler</h3>
+          <p>Demo brief: this sample story looks at shade, trees and comfortable routes around a neighbourhood.</p>
+          <p class="story-byline">SAMPLE STORY <span aria-hidden="true">·</span> 8:30 AM</p>
+        </article>
+
+        <article class="story-card" data-category="world" data-search="world energy clean power solar wind communities climate">
+          <div class="story-top"><span class="topic-tag">World</span><span class="read-time">4 min read</span></div>
+          <div class="story-art art-sun" aria-hidden="true"><span>ENERGY<br>SHIFT</span></div>
+          <h3>What a cleaner power mix could mean for communities</h3>
+          <p>Demo brief: a plain-language explainer on renewable energy and local planning.</p>
+          <p class="story-byline">SAMPLE STORY <span aria-hidden="true">·</span> 8:10 AM</p>
+        </article>
+
+        <article class="story-card" data-category="technology" data-search="technology devices repair reuse electronics waste longer life">
+          <div class="story-top"><span class="topic-tag">Technology</span><span class="read-time">2 min read</span></div>
+          <div class="story-art art-device" aria-hidden="true"><span>USE IT<br>LONGER</span></div>
+          <h3>Repair groups help devices stay useful for longer</h3>
+          <p>Demo brief: volunteers share simple ways to keep everyday electronics in use.</p>
+          <p class="story-byline">SAMPLE STORY <span aria-hidden="true">·</span> 7:55 AM</p>
+        </article>
+
+        <article class="story-card" data-category="community" data-search="community library sharing borrow tools books repair events">
+          <div class="story-top"><span class="topic-tag">Community</span><span class="read-time">3 min read</span></div>
+          <div class="story-art art-library" aria-hidden="true"><span>SHARE<br>MORE</span></div>
+          <h3>Neighbourhood libraries make sharing part of daily life</h3>
+          <p>Demo brief: a look at community spaces where people can borrow and exchange items.</p>
+          <p class="story-byline">SAMPLE STORY <span aria-hidden="true">·</span> 7:40 AM</p>
+        </article>
+
+        <article class="story-card" data-category="singapore" data-search="singapore food waste market compost community kitchen">
+          <div class="story-top"><span class="topic-tag">Singapore</span><span class="read-time">3 min read</span></div>
+          <div class="story-art art-food" aria-hidden="true"><span>LESS<br>WASTE</span></div>
+          <h3>Small food-sharing projects find new uses for surplus</h3>
+          <p>Demo brief: community kitchens test practical ways to share extra food.</p>
+          <p class="story-byline">SAMPLE STORY <span aria-hidden="true">·</span> 7:25 AM</p>
+        </article>
+
+        <article class="story-card" data-category="world" data-search="world transport buses walking cycling streets travel clean air">
+          <div class="story-top"><span class="topic-tag">World</span><span class="read-time">4 min read</span></div>
+          <div class="story-art art-move" aria-hidden="true"><span>MOVE<br>WELL</span></div>
+          <h3>Designing streets for short trips without a car</h3>
+          <p>Demo brief: how safe walking and cycling routes can support local travel.</p>
+          <p class="story-byline">SAMPLE STORY <span aria-hidden="true">·</span> 7:05 AM</p>
+        </article>
+      </div>
+      <p class="empty-message" id="empty-message" hidden>No sample stories match that search. Try another word or topic.</p>
+    </section>
+
+    <section class="green-section" id="green-design" aria-labelledby="green-title">
+      <div class="green-heading">
+        <p class="eyebrow">BUILT WITH CARE</p>
+        <h2 id="green-title">Less loading.<br>More reading.</h2>
+        <p>This student concept keeps the interface useful while reducing unnecessary work for the browser.</p>
+      </div>
+      <ul class="principle-list">
+        <li><span class="principle-index">01</span><div><h3>Keep assets local and small</h3><p>No external fonts, tracking scripts or large photos are loaded.</p></div></li>
+        <li><span class="principle-index">02</span><div><h3>Do only needed work</h3><p>Search waits briefly while you type, then filters the six cards already on the page.</p></div></li>
+        <li><span class="principle-index">03</span><div><h3>Give readers a simpler view</h3><p>Text-first mode hides decorative artwork while keeping all story information available.</p></div></li>
+      </ul>
+    </section>
+
+    <section class="prototype-note" aria-labelledby="note-title">
+      <p class="eyebrow">PROJECT NOTE</p>
+      <h2 id="note-title">A classroom prototype, not a live news service.</h2>
+      <p>All headlines and summaries on this page are sample content. This independent student redesign is inspired by news homepage layouts and is not an official CNA website.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">NEWSROOM LITE</a>
+    <p>Student sustainability redesign · Demo content only</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
